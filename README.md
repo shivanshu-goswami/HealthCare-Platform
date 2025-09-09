@@ -4,7 +4,7 @@ A comprehensive healthcare platform built with **Next.js 15**, **Prisma**, **Cle
 
 ## 🔗 Live Demo
 
-**[🌐 View Live Application](https://wellnessroute.netlify.app/)**
+**[🌐 View Live Application](https://careconnect-healthplatform.netlify.app/)**
 
 ### 🏠 **Homepage & Landing**
 ![Homepage](./public/readme/Preview%20short.png)
